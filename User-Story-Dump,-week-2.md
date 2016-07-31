@@ -19,6 +19,31 @@ C: 3
 P: High  
 
 As a fixture manager  
+I want the application to save as a I work  
+Because it annoyed me hitting 'Save' all the time on the old application.  
+C: 1  
+P: Medium  
+
+As a fixture manager  
+I want to be able to correct/revert my mistakes  
+Because I make mistakes.  
+C: 1  
+P: Medium  
+
+As a fixture manager    
+I want to able to use the keyboard exclusively, if I want  
+Because using the keyboard exclusively can be faster, and it annoyed me the old application didn't support this.  
+C: 1  
+P: Low  
+
+As a fixture manager  
+I want to able to enter information in any order  
+Because my train-of-thought may not be the same order as the information presented, and it annoyed me the old  
+application didn't support this.  
+C: 1  
+P: Low  
+
+As a fixture manager  
 I want to Create/Remove/Update/Delete a league in the program  
 So I can make fixtures for that league  
 C: 2  
@@ -38,25 +63,55 @@ P: Medium
 
 As a fixture manager  
 I want to assign venues as home grounds for teams  
-So I can plot a fair and even spread of home vs. away games for each team  
+So I can plot a fair and even spread of home vs. away games for each team - TODO not true  
 C: 1  
 P: Medium  
 
 As a fixture manager  
-I want to manually reserve matchups before generating a fixture  
-So I can start a fixture off with the matches that are needed  
+I want to assign teams as not having a home ground  
+Because some teams don't have a home ground  
+C: 1  
+P: Medium  
+
+As a fixture manager  
+I want to set a season start/end date  
+So I can start/end the fixture according to other leagues and external events  
+C: 2  
+P: High
+
+As a fixture manager  
+I want to enter constraints on a fixture  
+Because the fixture is constrained by external factors  
+C: 2  
+P: High  
+
+As a fixture manager  
+I want to enter a priority on constraints on a fixture  
+Because sometimes not all constraints can be met, and I want higher priority constraints met first  
+C: 2  
+P: High  
+
+As a fixture manager  
+I want to enter constraints on a fixture and track who requested that constraint  
+So I know constraints requested by clubs, and I know if a club's constraint isn't met.  
+C: 2  
+P: High  
+
+As a fixture manager  
+I want to constrain a match for team vs team on particular fixture weekend  
+So I can manage blockbuster games for the success of SANFL & fans.  
 C: 2  
 P: High  
 
 As a fixture manager  
 I want to bias matchups to have a higher likelihood of occuring before generating a fixture  
-So I can strive to accomodate fixture requests from stakeholders that are in conflict via a fair and random selection process (if it is not decided by management)  
+So I can strive to accommodate fixture requests from stakeholders that are in conflict via a fair and random selection process (if it is not decided by management)  
 C: 3  
 P: Low  
 
 As a fixture manager  
-I want to customise the number of byes before generating a fixture  
-So I can ensure a fair number of byes in the resulting fixture  
+I want to customise the number of byes  
+So I can ensure teams get a break and so I can support uneven number of teams.  
 C: 1  
 P: Medium  
 
@@ -73,7 +128,7 @@ C: 1
 P: Medium  
 
 As a fixture manager  
-I want the program to warn me if a fixture is impossible to generate with the entered constraints  
+I want the program to warn me if a fixture is impossible with the entered constraints  
 So I can adjust my fixture constraints accordingly to make a feasible fixture  
 C: 1  
 P: High  
@@ -86,7 +141,7 @@ P: Medium
 
 As a fixture manager  
 I want to be warned when tweaking a generated fixture if I will break its constraints with such an action *without* being prevented from doing it  
-So I can retain adherance to the rules of the fixture when adjusting it and control for any tweaks required  
+So I can retain adherence to the rules of the fixture when adjusting it and control for any tweaks required  
 C: 2  
 P: Medium  
 

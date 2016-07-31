@@ -25,6 +25,30 @@ C: 1
 P: Medium  
 
 As a fixture manager  
+I want the application to remember the information I entered if I exit the application  
+So I don't have to re-enter the information again.  
+C: 1  
+P: High
+
+As a fixture manager  
+I want to exit the application whilst solving a fixture and not lose progress.   
+So I can shutdown the computer.  
+C: 3  
+P: Low
+
+As a fixture manager  
+I want to stop the fixture solving.   
+So I can correct a mistake or do something else with the computer.  
+C: 1  
+P: High
+
+As a fixture manager  
+I want to know how long the fixture solving will take.   
+So I can plan to do other tasks in my day.  
+C: 3  
+P: Low
+
+As a fixture manager  
 I want to be able to correct/revert my mistakes  
 Because I make mistakes.  
 C: 1  
@@ -46,6 +70,12 @@ P: Low
 As a fixture manager  
 I want to Create/Remove/Update/Delete a league in the program  
 So I can make fixtures for that league  
+C: 2  
+P: High  
+
+As a fixture manager  
+I want to know what league I'm viewing/editing  
+So I don't confused if I've created multiple leagues  
 C: 2  
 P: High  
 
@@ -80,6 +110,12 @@ C: 2
 P: High
 
 As a fixture manager  
+I want to enter dates with help from a calendar  
+Because a calendar is familiar  
+C: 1  
+P: Low
+
+As a fixture manager  
 I want to enter constraints on a fixture  
 Because the fixture is constrained by external factors  
 C: 2  
@@ -96,6 +132,12 @@ I want to enter constraints on a fixture and track who requested that constraint
 So I know constraints requested by clubs, and I know if a club's constraint isn't met.  
 C: 2  
 P: High  
+
+As a fixture manager  
+I want to constrain the minimum and maximum games teams verse each other. 
+So I can create a fixture if circumstances change in the future (currently SANFL min is 2, max is 2)  
+C: 2  
+P: Low
 
 As a fixture manager  
 I want to constrain a match for team vs team on particular fixture weekend  
@@ -116,10 +158,16 @@ C: 1
 P: Medium  
 
 As a fixture manager  
-I want to customise the spread of byes before generating a fixture  
+I want to customise the spread of byes  
 So I can ensure a fair spread of byes in the resulting fixture  
 C: 2  
 P: Medium  
+
+As a fixture manager  
+I want a fixture with split rounds  
+So teams get a rest and the season can start/end on the correct dates  
+C: 2  
+P: Low
 
 As a fixture manager  
 I want to constrain a fixture according to an entered number of rounds  

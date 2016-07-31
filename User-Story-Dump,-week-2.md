@@ -27,8 +27,8 @@ C: 1
 P: Medium  
 
 As a fixture manager  
-I want the application to remember the information I entered if I exit the application  
-So I don't have to re-enter the information again.  
+I want the application to remember the information I enter  
+So I don't have to re-enter the information again if I exit the application.  
 C: 1  
 P: High
 
@@ -78,8 +78,20 @@ C: 1
 P: High  
 
 As a fixture manager  
+I want to view teams in a league  
+So I can review my data entry to ensure it is correct  
+C: 1  
+P: High  
+
+As a fixture manager  
 I want to Create/Remove/Update/Delete venues in a league  
 So I can use those venues to make fixtures  
+C: 1  
+P: Medium  
+
+As a fixture manager  
+I want to view venues in a league  
+So I can review my data entry to ensure it is correct  
 C: 1  
 P: Medium  
 

@@ -9,8 +9,10 @@ Complexity is 1, 2, or 3, where 3 is highest and may need to be broken down.
 Priority is Low, Medium, or High.
 Both Priority and Complexity are subject to change. What I provided is just my vote for these things and can be averaged with other people's vote.
 
-### User Stories
+## User Stories
 _Please expand on this list with your own stories_
+
+### User Interface
 
 As a fixture manager  
 I want a user friendly and consistent interface design  
@@ -31,24 +33,6 @@ C: 1
 P: High
 
 As a fixture manager  
-I want to exit the application whilst solving a fixture and not lose progress.   
-So I can shutdown the computer.  
-C: 3  
-P: Low
-
-As a fixture manager  
-I want to stop the fixture solving.   
-So I can correct a mistake or do something else with the computer.  
-C: 1  
-P: High
-
-As a fixture manager  
-I want to know how long the fixture solving will take.   
-So I can plan to do other tasks in my day.  
-C: 3  
-P: Low
-
-As a fixture manager  
 I want to be able to correct/revert my mistakes  
 Because I make mistakes.  
 C: 1  
@@ -66,6 +50,14 @@ Because my train-of-thought may not be the same order as the information present
 application didn't support this.  
 C: 1  
 P: Low  
+
+As a fixture manager  
+I want to save a 'template' of fixture constraints in a league  
+So I can create new fixtures for a league without needing to re-enter as much information  
+C: 1  
+P: Medium  
+
+### Data Entry
 
 As a fixture manager  
 I want to Create/Remove/Update/Delete a league in the program  
@@ -116,6 +108,44 @@ C: 1
 P: Low
 
 As a fixture manager  
+I want to bias matchups to have a higher likelihood of occuring before generating a fixture  
+So I can strive to accommodate fixture requests from stakeholders that are in conflict via a fair and random selection process (if it is not decided by management)  
+C: 3  
+P: Low  
+
+As a fixture manager  
+I want to customise the number of byes  
+So I can ensure teams get a break and so I can support uneven number of teams.  
+C: 1  
+P: Medium  
+
+As a fixture manager  
+I want to customise the spread of byes  
+So I can ensure a fair spread of byes in the resulting fixture  
+C: 2  
+P: Medium  
+
+As a fixture manager  
+I want a fixture with split rounds  
+So teams get a rest and the season can start/end on the correct dates  
+C: 2  
+P: Low
+
+As a fixture manager  
+I want the option to auto-fill the number of rounds required according to number of teams, byes, and number of times that teams must play one another  
+So I can create a fixture according to the above parameters without needing to work out the number of rounds myself  
+C: 1  
+P: Low  
+
+As a fixture manager  
+I want to make sure that matchups are not repeated within X number of rounds  
+So I can ensure a fair and even spread of matchups for a fixture  
+C: 2  
+P: High  
+
+### Constraints
+
+As a fixture manager  
 I want to enter constraints on a fixture  
 Because the fixture is constrained by external factors  
 C: 2  
@@ -146,30 +176,6 @@ C: 2
 P: High  
 
 As a fixture manager  
-I want to bias matchups to have a higher likelihood of occuring before generating a fixture  
-So I can strive to accommodate fixture requests from stakeholders that are in conflict via a fair and random selection process (if it is not decided by management)  
-C: 3  
-P: Low  
-
-As a fixture manager  
-I want to customise the number of byes  
-So I can ensure teams get a break and so I can support uneven number of teams.  
-C: 1  
-P: Medium  
-
-As a fixture manager  
-I want to customise the spread of byes  
-So I can ensure a fair spread of byes in the resulting fixture  
-C: 2  
-P: Medium  
-
-As a fixture manager  
-I want a fixture with split rounds  
-So teams get a rest and the season can start/end on the correct dates  
-C: 2  
-P: Low
-
-As a fixture manager  
 I want to constrain a fixture according to an entered number of rounds  
 So I can create a fixture with any number of rounds as are necessary  
 C: 1  
@@ -182,6 +188,34 @@ C: 1
 P: High  
 
 As a fixture manager  
+I want to constrain a fixture to the number of repeat matchups for each team before generating a fixture  
+So I can enforce a fair spread of matchups in a fixture  
+C: 2  
+P: High  
+
+### Solver
+
+As a fixture manager  
+I want to exit the application whilst solving a fixture and not lose progress.   
+So I can shutdown the computer.  
+C: 3  
+P: Low
+
+As a fixture manager  
+I want to stop the fixture solving.   
+So I can correct a mistake or do something else with the computer.  
+C: 1  
+P: High
+
+As a fixture manager  
+I want to know how long the fixture solving will take.   
+So I can plan to do other tasks in my day.  
+C: 3  
+P: Low
+
+### Post Solving
+
+As a fixture manager  
 I want to manually adjust a generated fixture's matchups  
 So I can tweak a favourable fixture slightly without generating an entirely new one  
 C: 1  
@@ -191,30 +225,6 @@ As a fixture manager
 I want to be warned when tweaking a generated fixture if I will break its constraints with such an action *without* being prevented from doing it  
 So I can retain adherence to the rules of the fixture when adjusting it and control for any tweaks required  
 C: 2  
-P: Medium  
-
-As a fixture manager  
-I want to constrain a fixture to the number of repeat matchups for each team before generating a fixture  
-So I can enforce a fair spread of matchups in a fixture  
-C: 2  
-P: High  
-
-As a fixture manager  
-I want the option to auto-fill the number of rounds required according to number of teams, byes, and number of times that teams must play one another  
-So I can create a fixture according to the above parameters without needing to work out the number of rounds myself  
-C: 1  
-P: Low  
-
-As a fixture manager  
-I want to make sure that matchups are not repeated within X number of rounds  
-So I can ensure a fair and even spread of matchups for a fixture  
-C: 2  
-P: High  
-
-As a fixture manager  
-I want to save a 'template' of fixture constraints in a league  
-So I can create new fixtures for a league without needing to re-enter as much information  
-C: 1  
 P: Medium  
 
 As a fixture manager  

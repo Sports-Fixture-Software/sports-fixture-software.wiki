@@ -12,123 +12,123 @@ Both Priority and Complexity are subject to change. What I provided is just my v
 ### User Stories
 _Please expand on this list with your own stories_
 
-As a fixture manager
-I want a user friendly and consistent interface design
-So I can generate fixtures quickly and with little frustration
-C: 3
-P: High
+As a fixture manager  
+I want a user friendly and consistent interface design  
+So I can generate fixtures quickly and with little frustration  
+C: 3  
+P: High  
 
-As a fixture manager
-I want to Create/Remove/Update/Delete a league in the program
-So I can make fixtures for that league
-C: 2
-P: High
+As a fixture manager  
+I want to Create/Remove/Update/Delete a league in the program  
+So I can make fixtures for that league  
+C: 2  
+P: High  
 
-As a fixture manager
-I want to Create/Remove/Update/Delete teams in a league
-So I can have teams to make fixtures from
-C: 1
-P: High
+As a fixture manager  
+I want to Create/Remove/Update/Delete teams in a league  
+So I can have teams to make fixtures from  
+C: 1  
+P: High  
 
-As a fixture manager
-I want to Create/Remove/Update/Delete venues in a league
-So I can use those venues to make fixtures
-C: 1
-P: Medium
+As a fixture manager  
+I want to Create/Remove/Update/Delete venues in a league  
+So I can use those venues to make fixtures  
+C: 1  
+P: Medium  
 
-As a fixture manager
-I want to assign venues as home grounds for teams
-So I can plot a fair and even spread of home vs. away games for each team
-C: 1
-P: Medium
+As a fixture manager  
+I want to assign venues as home grounds for teams  
+So I can plot a fair and even spread of home vs. away games for each team  
+C: 1  
+P: Medium  
 
-As a fixture manager
-I want to manually reserve matchups before generating a fixture
-So I can start a fixture off with the matches that are needed
-C: 2
-P: High
+As a fixture manager  
+I want to manually reserve matchups before generating a fixture  
+So I can start a fixture off with the matches that are needed  
+C: 2  
+P: High  
 
-As a fixture manager
-I want to bias matchups to have a higher likelihood of occuring before generating a fixture
-So I can strive to accomodate fixture requests from stakeholders that are in conflict via a fair and random selection process (if it is not decided by management)
-C: 3
-P: Low
+As a fixture manager  
+I want to bias matchups to have a higher likelihood of occuring before generating a fixture  
+So I can strive to accomodate fixture requests from stakeholders that are in conflict via a fair and random selection process (if it is not decided by management)  
+C: 3  
+P: Low  
 
-As a fixture manager
-I want to customise the number of byes before generating a fixture
-So I can ensure a fair number of byes in the resulting fixture
-C: 1
-P: Medium
+As a fixture manager  
+I want to customise the number of byes before generating a fixture  
+So I can ensure a fair number of byes in the resulting fixture  
+C: 1  
+P: Medium  
 
-As a fixture manager
-I want to customise the spread of byes before generating a fixture
-So I can ensure a fair spread of byes in the resulting fixture
-C: 2
-P: Medium
+As a fixture manager  
+I want to customise the spread of byes before generating a fixture  
+So I can ensure a fair spread of byes in the resulting fixture  
+C: 2  
+P: Medium  
 
-As a fixture manager
-I want to constrain a fixture according to an entered number of rounds
-So I can create a fixture with any number of rounds as are necessary
-C: 1
-P: Medium
+As a fixture manager  
+I want to constrain a fixture according to an entered number of rounds  
+So I can create a fixture with any number of rounds as are necessary  
+C: 1  
+P: Medium  
 
-As a fixture manager
-I want the program to warn me if a fixture is impossible to generate with the entered constraints
-So I can adjust my fixture constraints accordingly to make a feasible fixture
-C: 1
-P: High
+As a fixture manager  
+I want the program to warn me if a fixture is impossible to generate with the entered constraints  
+So I can adjust my fixture constraints accordingly to make a feasible fixture  
+C: 1  
+P: High  
 
-As a fixture manager
-I want to manually adjust a generated fixture's matchups
-So I can tweak a favourable fixture slightly without generating an entirely new one
-C: 1
-P: Medium
+As a fixture manager  
+I want to manually adjust a generated fixture's matchups  
+So I can tweak a favourable fixture slightly without generating an entirely new one  
+C: 1  
+P: Medium  
 
-As a fixture manager
-I want to be warned when tweaking a generated fixture if I will break its constraints with such an action *without* being prevented from doing it
-So I can retain adherance to the rules of the fixture when adjusting it and control for any tweaks required
-C: 2
-P: Medium
+As a fixture manager  
+I want to be warned when tweaking a generated fixture if I will break its constraints with such an action *without* being prevented from doing it  
+So I can retain adherance to the rules of the fixture when adjusting it and control for any tweaks required  
+C: 2  
+P: Medium  
 
-As a fixture manager
-I want to constrain a fixture to the number of repeat matchups for each team before generating a fixture
-So I can enforce a fair spread of matchups in a fixture
-C: 2
-P: High
+As a fixture manager  
+I want to constrain a fixture to the number of repeat matchups for each team before generating a fixture  
+So I can enforce a fair spread of matchups in a fixture  
+C: 2  
+P: High  
 
-As a fixture manager
-I want the option to auto-fill the number of rounds required according to number of teams, byes, and number of times that teams must play one another
-So I can create a fixture according to the above parameters without needing to work out the number of rounds myself
-C: 1
-P: Low
+As a fixture manager  
+I want the option to auto-fill the number of rounds required according to number of teams, byes, and number of times that teams must play one another  
+So I can create a fixture according to the above parameters without needing to work out the number of rounds myself  
+C: 1  
+P: Low  
 
-As a fixture manager
-I want to make sure that matchups are not repeated within X number of rounds
-So I can ensure a fair and even spread of matchups for a fixture
-C: 2
-P: High
+As a fixture manager  
+I want to make sure that matchups are not repeated within X number of rounds  
+So I can ensure a fair and even spread of matchups for a fixture  
+C: 2  
+P: High  
 
-As a fixture manager
-I want to save a 'template' of fixture contraints in a league
-So I can create new fixtures for a league without needing to re-enter as much information
-C: 1
-P: Medium
+As a fixture manager  
+I want to save a 'template' of fixture constraints in a league  
+So I can create new fixtures for a league without needing to re-enter as much information  
+C: 1  
+P: Medium  
 
-As a fixture manager
-I want to export generated full fixtures to PDF and/or spreadsheet forms
-So I can distribute generated fixture information to stakeholders for review
-C: 2
-P: Medium
+As a fixture manager  
+I want to export generated full fixtures to PDF and/or spreadsheet forms  
+So I can distribute generated fixture information to stakeholders for review  
+C: 2  
+P: Medium  
 
-As a fixture manager
-I want to export generated team-specific fixtures to PDF and/or spreadsheet forms
-So I can distribute generated fixture information to clubs for review
-C: 2
-P: Medium
+As a fixture manager  
+I want to export generated team-specific fixtures to PDF and/or spreadsheet forms  
+So I can distribute generated fixture information to clubs for review  
+C: 2  
+P: Medium  
 
-As a fixture manager
-I want to have a user manual for the program
-So I can refer to it when needing to perform particular tasks in the program
-C: 2
-P: Low
+As a fixture manager  
+I want to have a user manual for the program  
+So I can refer to it when needing to perform particular tasks in the program  
+C: 2  
+P: Low  
 

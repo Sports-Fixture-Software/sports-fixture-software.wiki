@@ -97,15 +97,15 @@ P: Medium
 
 As a fixture manager  
 I want to assign venues as home grounds for teams  
-So I can plot a fair and even spread of home vs. away games for each team - TODO not true  
+So I avoid having two games at the same ground at the same time, and to meet ground constraints 
 C: 1  
-P: Medium  
+P: Very Low - Not doing this yet  
 
 As a fixture manager  
 I want to assign teams as not having a home ground  
-Because some teams don't have a home ground  
+So I avoid having two games at the same ground at the same time, and to meet ground constraints  
 C: 1  
-P: Medium  
+P: Very Low - Not doing this yet  
 
 As a fixture manager  
 I want to set a season start/end date  
@@ -115,7 +115,7 @@ P: High
 
 As a fixture manager  
 I want to enter dates with help from a calendar  
-Because a calendar is familiar  
+So I can enter dates using what is familiar and I can easily see the weekends.  
 C: 1  
 P: Low
 
@@ -144,16 +144,10 @@ C: 2
 P: Low
 
 As a fixture manager  
-I want the option to auto-fill the number of rounds required according to number of teams, byes, and number of times that teams must play one another  
-So I can create a fixture according to the above parameters without needing to work out the number of rounds myself  
+I want help organising number of rounds required according to number of teams, season end date, byes, and number of times that teams must play one another  
+So I can create a fixture without needing to work out the numbers by myself  
 C: 1  
 P: Low  
-
-As a fixture manager  
-I want to make sure that matchups are not repeated within X number of rounds  
-So I can ensure a fair and even spread of matchups for a fixture  
-C: 2  
-P: High  
 
 ### Constraints
 
@@ -166,6 +160,12 @@ P: High
 As a fixture manager  
 I want to enter a priority on constraints on a fixture  
 Because sometimes not all constraints can be met, and I want higher priority constraints met first  
+C: 2  
+P: High  
+
+As a fixture manager  
+I want to make sure that matchups are not repeated within X number of rounds  
+So I can ensure a fair and even spread of matchups for a fixture  
 C: 2  
 P: High  
 
@@ -234,6 +234,12 @@ C: 1
 P: Medium  
 
 As a fixture manager  
+I want to manually adjust a generated fixture's matchups from a fixture I generated days ago  
+So I can tweak a favourable fixture slightly without generating an entirely new one  
+C: 1  
+P: Low  
+
+As a fixture manager  
 I want to be warned when tweaking a generated fixture if I will break its constraints with such an action *without* being prevented from doing it  
 So I can retain adherence to the rules of the fixture when adjusting it and control for any tweaks required  
 C: 2  
@@ -246,14 +252,40 @@ C: 2
 P: Medium  
 
 As a fixture manager  
+I want a template for the generated PDFs  
+So I can make the generated fixtures look how I want  
+C: 2  
+P: Medium  
+
+As a fixture manager  
 I want to export generated team-specific fixtures to PDF and/or spreadsheet forms  
 So I can distribute generated fixture information to clubs for review  
 C: 2  
 P: Medium  
 
+## Application Support
+
 As a fixture manager  
 I want to have a user manual for the program  
 So I can refer to it when needing to perform particular tasks in the program  
+C: 2  
+P: Low  
+
+As an IT professional 
+I want to have a installation manual for the program  
+So I can install the program  
+C: 2  
+P: Low  
+
+As an IT professional  
+I want to have a installation process that is similar to other Windows applications  
+So I find the install an easy process  
+C: 2  
+P: Low  
+
+As an IT professional 
+I want to have a installation process that can be automated without user input  
+So I deploy the application to multiple computers quickly  
 C: 2  
 P: Low  
 

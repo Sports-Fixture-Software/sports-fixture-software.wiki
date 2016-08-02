@@ -15,12 +15,6 @@ _Please expand on this list with your own stories_
 ### User Interface
 
 As a fixture manager  
-I want a user friendly and consistent interface design  
-So I can generate fixtures quickly and with little frustration  
-C: 3  
-P: High  
-
-As a fixture manager  
 I want the application to save as a I work  
 Because it annoyed me hitting 'Save' all the time on the old application.  
 C: 1  
@@ -60,28 +54,58 @@ P: Medium
 ### Data Entry
 
 As a fixture manager  
-I want to Create/Remove/Update/Delete a league in the program  
+I want to Create a league in the program  
 So I can make fixtures for that league  
-C: 2  
+C: 2 - 13 (including app/db setup)  
 P: High  
 
 As a fixture manager  
-I want to know what league I'm viewing/editing  
-So I don't confused if I've created multiple leagues  
-C: 2  
+I want to View a list of leagues  
+So I can review my work  
+C: 2 - 5   
+P: High 
+
+As a fixture manager  
+I want to Edit a league in the program  
+So I can fix mistakes and update data  
+C: 2 - 8  
+P: High
+
+As a fixture manager  
+I want to Delete a league in the program  
+So I can get rid of old leagues  
+C: 2 - 2  
 P: High  
 
 As a fixture manager  
-I want to Create/Remove/Update/Delete teams in a league  
+I want to view the details of a league  
+So I can create fixtures inside it  
+C:  - 3  
+P: High  
+
+As a fixture manager  
+I want to Create a team inside a league  
 So I can have teams to make fixtures from  
-C: 1  
+C: 1 - 5  
 P: High  
 
 As a fixture manager  
-I want to view teams in a league  
-So I can review my data entry to ensure it is correct  
-C: 1  
+I want to List teams in a league  
+So I can have teams to make fixtures from  
+C: 1 - 3  
 P: High  
+
+As a fixture manager  
+I want to edit teams in a league  
+So I can have teams to make fixtures from  
+C: 1 - 2  
+P: High  
+
+As a fixture manager  
+I want to remove teams from a league  
+So I can have teams to make fixtures from  
+C: 1 - 1  
+P: High    
 
 As a fixture manager  
 I want to Create/Remove/Update/Delete venues in a league  
@@ -110,7 +134,7 @@ P: Very Low - Not doing this yet
 As a fixture manager  
 I want to set a season start/end date  
 So I can start/end the fixture according to other leagues and external events  
-C: 2  
+C: 2 - 8  
 P: High
 
 As a fixture manager  
@@ -210,13 +234,13 @@ P: High
 As a fixture manager  
 I want to exit the application whilst solving a fixture and not lose progress.   
 So I can shutdown the computer.  
-C: 3  
+C: 3 - 40  
 P: Low
 
 As a fixture manager  
 I want to stop the fixture solving.   
 So I can correct a mistake or do something else with the computer.  
-C: 1  
+C: 1 - 1  
 P: High
 
 As a fixture manager  

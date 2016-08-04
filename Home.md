@@ -8,3 +8,6 @@
 
 # User Story Dump
 * [[Dump for week 2 (add new stories here for the next meeting)|User Story Dump, week 2]]
+
+# Developer Pages
+* [[Setting up Visual Studio Code & Electron|Dev\SetupVSCode]]

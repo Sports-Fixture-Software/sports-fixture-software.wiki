@@ -5,9 +5,9 @@ _A note on features:_
 There are other features I have decided to avoid for now, such as time scheduling and venue booking across leagues. These can be expanded further down the track. For now, focus should be on generating fixtures for the SANFL primarily, leaving the design extensible enough for other leagues to interact.
 
 **Key:** _(We can use a different system if preferable. This is just what I've put in as interim.)_
-Complexity is 1, 2, or 3, where 3 is highest and may need to be broken down.
-Priority is Low, Medium, or High.
-Both Priority and Complexity are subject to change. What I provided is just my vote for these things and can be averaged with other people's vote.
+Complexity is in story points.  
+Priority is Low, Medium, or High.  
+Both Priority and Complexity are subject to change. What I provided is just my vote for these things and can be averaged with other people's vote.  
 
 ## User Stories
 _Please expand on this list with your own stories_

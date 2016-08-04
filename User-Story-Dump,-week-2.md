@@ -15,18 +15,6 @@ _Please expand on this list with your own stories_
 ### User Interface
 
 As a fixture manager  
-I want the application to save as a I work  
-Because it annoyed me hitting 'Save' all the time on the old application.  
-C: 1  
-P: Medium  
-
-As a fixture manager  
-I want the application to remember the information I enter  
-So I don't have to re-enter the information again if I exit the application.  
-C: 1  
-P: High
-
-As a fixture manager  
 I want to be able to correct/revert my mistakes  
 Because I make mistakes.  
 C: 1  
@@ -39,48 +27,50 @@ C: 1
 P: Low  
 
 As a fixture manager  
-I want to able to enter information in any order  
-Because my train-of-thought may not be the same order as the information presented, and it annoyed me the old  
-application didn't support this.  
-C: 1  
-P: Low  
-
-As a fixture manager  
 I want to save a 'template' of fixture constraints in a league  
 So I can create new fixtures for a league without needing to re-enter as much information  
 C: 1  
 P: Medium  
 
 ### Data Entry
-
-As a fixture manager  
+A
+As a fixture manager
 I want to Create a league in the program  
 So I can make fixtures for that league  
-C: 2 - 13 (including app/db setup)  
+C: 13 13 13  
 P: High  
 
+A
+App skeleton
+A
+DB design
+
+A
 As a fixture manager  
 I want to View a list of leagues  
 So I can review my work  
-C: 2 - 5   
+C: 5 5 5   
 P: High 
 
+A
 As a fixture manager  
 I want to Edit a league in the program  
 So I can fix mistakes and update data  
-C: 2 - 8  
+C: 8 8 5  
 P: High
 
+A
 As a fixture manager  
 I want to Delete a league in the program  
 So I can get rid of old leagues  
-C: 2 - 2  
+C: 2 2 2  
 P: High  
 
+A
 As a fixture manager  
 I want to view the details of a league  
 So I can create fixtures inside it  
-C:  - 3  
+C: 8 8 8  
 P: High  
 
 As a fixture manager  
@@ -111,25 +101,25 @@ As a fixture manager
 I want to Create/Remove/Update/Delete venues in a league  
 So I can use those venues to make fixtures  
 C: 1  
-P: Medium  
+P: Low
 
 As a fixture manager  
 I want to view venues in a league  
 So I can review my data entry to ensure it is correct  
 C: 1  
-P: Medium  
+P: Low
 
 As a fixture manager  
 I want to assign venues as home grounds for teams  
 So I avoid having two games at the same ground at the same time, and to meet ground constraints 
 C: 1  
-P: Very Low - Not doing this yet  
+P: Low  
 
 As a fixture manager  
 I want to assign teams as not having a home ground  
 So I avoid having two games at the same ground at the same time, and to meet ground constraints  
 C: 1  
-P: Very Low - Not doing this yet  
+P: Low
 
 As a fixture manager  
 I want to set a season start/end date  
@@ -313,3 +303,23 @@ So I deploy the application to multiple computers quickly
 C: 2  
 P: Low  
 
+### Discarded Stories
+
+As a fixture manager  
+I want the application to save as a I work  
+Because it annoyed me hitting 'Save' all the time on the old application.  
+C: 1  
+P: Medium  
+
+As a fixture manager  
+I want the application to remember the information I enter  
+So I don't have to re-enter the information again if I exit the application.  
+C: 1  
+P: High
+
+As a fixture manager  
+I want to able to enter information in any order  
+Because my train-of-thought may not be the same order as the information presented, and it annoyed me the old  
+application didn't support this.  
+C: 1  
+P: Low  

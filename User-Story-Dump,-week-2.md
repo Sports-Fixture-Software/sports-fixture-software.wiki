@@ -33,40 +33,40 @@ C: 1
 P: Medium  
 
 ### Data Entry
-A
+A  
 As a fixture manager
 I want to Create a league in the program  
 So I can make fixtures for that league  
 C: 13 13 13  
 P: High  
 
-A
-App skeleton
-A
-DB design
+A  
+App skeleton - Michael
+A  
+DB design - Craig
 
-A
+A  
 As a fixture manager  
 I want to View a list of leagues  
 So I can review my work  
 C: 5 5 5   
 P: High 
 
-A
+A  
 As a fixture manager  
 I want to Edit a league in the program  
 So I can fix mistakes and update data  
 C: 8 8 5  
 P: High
 
-A
+A  
 As a fixture manager  
 I want to Delete a league in the program  
 So I can get rid of old leagues  
 C: 2 2 2  
 P: High  
 
-A
+A  
 As a fixture manager  
 I want to view the details of a league  
 So I can create fixtures inside it  

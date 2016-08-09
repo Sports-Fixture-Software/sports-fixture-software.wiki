@@ -15,5 +15,8 @@
 1. In Typescript, can now use:
 
     ```typescript
-    import * as sqlite3 from 'sqlite3';
+    import * as modulename from 'modulename';
+
+    // for example:
+    import * as sqlite from 'sqlite3';
     ```

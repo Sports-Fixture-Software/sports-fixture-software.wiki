@@ -51,12 +51,12 @@
 1. Client meetings successful
 1. All meetings minuted, promptly, with good detail
 
-## What didn't go well
+### What didn't go well
 1. Email sent to client without team review.
 1. A push to branch assigned to another team member.
 1. Retrospective late.
 
-## What could we improve
+### What could we improve
 1. All emails to client must first be reviewed by all team members. Review via slack. Emails must CC @ctreude.
 1. Only push to branches assigned to yourself. No pushing to branches assigned to other team members.
 1. Retrospective should be held sooner after sprint completes. The [Sprint 2](https://github.com/serp2016/sanfl/milestone/2) retrospective is scheduled for Friday 12-Aug-16 3:45pm & 5:00pm - the same day [Sprint 2](https://github.com/serp2016/sanfl/milestone/2) ends.

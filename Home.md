@@ -12,3 +12,4 @@
 
 # Developer Pages
 * [[Setting up Visual Studio Code & Electron|Dev\SetupVSCode]]
+* [[Adding Modules|Dev\AddingModules]]

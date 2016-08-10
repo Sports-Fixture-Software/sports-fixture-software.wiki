@@ -20,3 +20,7 @@
     // for example:
     import * as sqlite from 'sqlite3';
     ```
+
+# Notes
+## Native Node Modules
+* https://github.com/electron/electron/blob/master/docs/tutorial/using-native-node-modules.md

@@ -2,6 +2,7 @@
 ## Client Meetings
 * [[Minutes for meeting 01 held 29-Jul-16|Meetings\Minutes01]]
 * [[Minutes for meeting 02b held 05-Aug-16|Meetings\Minutes02b]]
+* [[Minutes for meeting 03a held 12-Aug-16|Meetings\Minutes03a]]
 
 ## Team Meetings
 * [[Minutes for meeting 02 held 02-Aug-16|Meetings\Minutes02]]

@@ -12,5 +12,6 @@
 * [[Dump for week 2 (add new stories here for the next meeting)|User Story Dump, week 2]]
 
 # Developer Pages
+* [[Model (database) Design|Dev\ModelDesign]]
 * [[Setting up Visual Studio Code & Electron|Dev\SetupVSCode]]
 * [[Adding Modules|Dev\AddingModules]]

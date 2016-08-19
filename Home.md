@@ -18,3 +18,6 @@
 * [[Model (database) Design|Dev\ModelDesign]]
 * [[Setting up Visual Studio Code & Electron|Dev\SetupVSCode]]
 * [[Adding Modules|Dev\AddingModules]]
+
+# Miscellaneous
+* [[Ingenuity Information|Misc\Ingenuity]]

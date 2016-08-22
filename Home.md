@@ -10,6 +10,7 @@
 * [[Minutes for meeting 03 held 09-Aug-16|Meetings\Minutes03]]
 * [[Minutes for meeting 03b held 12-Aug-16|Meetings\Minutes03b]]
 * [[Minutes for meeting 04 held 15-Aug-16|Meetings\Minutes04]]
+* [[Minutes for meeting 05 held 22-Aug-16|Meetings\Minutes05]]
 
 # User Story Dump
 * [[Dump for week 2 (add new stories here for the next meeting)|User Story Dump, week 2]]

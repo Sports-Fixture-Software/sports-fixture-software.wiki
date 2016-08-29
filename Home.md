@@ -13,6 +13,7 @@
 * [[Minutes for meeting 04 held 15-Aug-16|Meetings\Minutes04]]
 * [[Minutes for meeting 05 held 22-Aug-16|Meetings\Minutes05]]
 * [[Minutes for meeting 05b held 26-Aug-16|Meetings\Minutes05b]]
+* [[Minutes for meeting 06 held 29-Aug-16|Meetings\Minutes06]]
 
 # Sprint Retrospectives
 * [[Sprint 1 Retrospective|Meetings\Minutes03#sprint-1-retrospective]]  ([burndown](https://github.com/serp2016/sanfl/raw/misc/wiki/doc/wiki/Sprint01_burndown.png)) ([github link](https://github.com/serp2016/sanfl/milestone/1))

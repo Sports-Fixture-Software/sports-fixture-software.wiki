@@ -10,7 +10,7 @@
   <dd>Craig Keogh, Louis Griffith, Michael Humphris</dd>
 
   <dt>Next Meeting</dt>
-  <dd>Friday 29-Aug-2016 05:00pm at Level 4 Inkarni Wardli, University of Adelaide</dd>
+  <dd>Monday 29-Aug-2016 05:00pm at Level 4 Inkarni Wardli, University of Adelaide</dd>
 </dl>
 
 ## [Sprint 3](https://github.com/serp2016/sanfl/milestone/3) Retrospective

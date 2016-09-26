@@ -29,6 +29,7 @@
 # Design
 * [[Model (database) Design|Dev\ModelDesign]]
 * [[User Interface Design|Dev\UserInterfaceDesign]]
+* [[Constraint System Design (Incomplete)|Dev\ConstraintSystemDesign]]
 
 # User Story Dump
 * [[Dump for week 2 (add new stories here for the next meeting)|User Story Dump, week 2]]

@@ -33,4 +33,13 @@ _We're working with two different hierarchies here:_ The League above the equal 
 
 There may be some ways to do this, perhaps by having a second c map that maps to a flag for whether the constraint accepts its parent's version or its own. Alternatively, we could have some team-specific data stored on the fixture level, initially imported from the real teams themselves. Both of these approaches have problems.
 
-Honestly, I think this requires more of a sit down and brainstorm, perhaps in our next meeting. I'm just recalling what I remember and it's close to my bed time.
+**Current Solution To C Maps:**  
+Each team and fixture has two C maps. One for constraints on its level and one for constraints on the above level.
+
+Team-level constraints are stored in one C map in each team. This is checked first when iterating through constraints.
+
+Fixture-level constraints are stored in a C map in each fixture. This is supplied to the second C map in each team by the fixture when the fixture is instructed to generate. If the team-level map does not have a constraint, this map will be checked per team during generation.
+
+The league-level constraints are stored in a C map in each league. This is supplied to a second C map in fixtures when updated or when a new fixture is created. When a fixture is generated, it overlaps a C map of its own constraints over the top of the league level constraints before propagating the result to teams.
+
+This ensures that all teams will have a complete set of constraints in order of precedence when they need them during specific fixture generation.

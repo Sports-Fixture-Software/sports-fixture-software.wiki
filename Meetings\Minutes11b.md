@@ -16,7 +16,7 @@
 
 ## [Sprint 6](https://github.com/serp2016/sanfl/milestone/6) Retrospective
 ### What went well
-1. Client demonstration went - 5 features presented - [Team constraints](https://github.com/serp2016/sanfl/issues/88), [Fixture constraints](https://github.com/serp2016/sanfl/issues/87), [League constraints](https://github.com/serp2016/sanfl/issues/86), [Editing generated fixture](https://github.com/serp2016/sanfl/issues/83), [Export CSV](https://github.com/serp2016/sanfl/issues/77)
+1. Client demonstration went well - 5 features presented - [Team constraints](https://github.com/serp2016/sanfl/issues/88), [Fixture constraints](https://github.com/serp2016/sanfl/issues/87), [League constraints](https://github.com/serp2016/sanfl/issues/86), [Editing generated fixture](https://github.com/serp2016/sanfl/issues/83), [Export CSV](https://github.com/serp2016/sanfl/issues/77)
 1. Client is happy with the app
 1. Reminders about pull requests on Slack channel work well
 1. Up to 100 github issues
